@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>selected_area</name>
+    <Placemark>
+      <Snippet maxLines="0"> </Snippet>
+      <description> </description>
+      <name>Selected_Area</name>
+      <Point>
+        <coordinates>25.4983467992251,45.7326025897306,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <Snippet maxLines="0"> </Snippet>
+      <description> </description>
+      <name>Selected_Area</name>
+      <Point>
+        <coordinates>25.5561653461806,45.7333480413568,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <Snippet maxLines="0"> </Snippet>
+      <description> </description>
+      <name>Selected_Area</name>
+      <Point>
+        <coordinates>25.5580171292868,45.6613643235267,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <Snippet maxLines="0"> </Snippet>
+      <description> </description>
+      <name>Selected_Area</name>
+      <Point>
+        <coordinates>25.5002726707365,45.6606207306323,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <Snippet maxLines="0"> </Snippet>
+      <description> </description>
+      <name>Selected_Area</name>
+      <Point>
+        <coordinates>25.4983467992251,45.7326025897306,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

@@ -1,0 +1,13 @@
+Metadata-Version: 2.2
+Name: satellite_dataset
+Version: 1.0.0
+Requires-Python: >=3.7
+Requires-Dist: numpy
+Requires-Dist: torch
+Requires-Dist: rasterio
+Requires-Dist: tqdm
+Requires-Dist: matplotlib
+Requires-Dist: psutil
+Requires-Dist: pytest
+Dynamic: requires-dist
+Dynamic: requires-python

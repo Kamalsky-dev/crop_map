@@ -1,0 +1,17 @@
+# Data Paths
+train_json_path: "E:/crop_map/Dual_ResNet/dataset.json"  # Your dataset.json path
+val_json_path: null  # If null, will use test split from train_json_path
+
+# Data Processing
+patch_size: 128
+stride: 64
+augmentation: true
+
+# Logging
+log_dir: "logs"
+log_frequency: 100
+
+# Validation
+val_frequency: 1  # Validate every epoch
+save_predictions: true
+max_saved_samples: 10

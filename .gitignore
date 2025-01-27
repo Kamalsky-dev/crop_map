@@ -1,0 +1,17 @@
+.venv
+.env
+*.shp
+*.shx
+*.dbf
+*.tif
+*.png
+*.txt
+*.pth
+*.prj
+*.img
+*.hdr
+*.__pycache__
+*.csv
+*.json
+*.pyc
+*.pdf

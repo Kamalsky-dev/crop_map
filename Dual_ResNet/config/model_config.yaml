@@ -1,0 +1,37 @@
+# Model Architecture
+s1_channels: 3  # VV, VH, ratio
+s2_channels: 14  # S2 bands + time delta
+output_channels: 13  # S2 bands
+hidden_dim: 256
+min_temporal_context: 6
+
+# Training Parameters
+batch_size: 32
+learning_rate: 0.0001  # 1e-4
+weight_decay: 0.00001  # 1e-5
+num_epochs: 100
+
+# Optimizer Settings
+beta1: 0.9
+beta2: 0.999
+
+# Learning Rate Scheduler
+scheduler_patience: 10
+scheduler_factor: 0.5
+min_lr: 0.000001  # 1e-6
+
+# Loss Weights
+l1_weight: 1.0
+ssim_weight: 1.0
+perceptual_weight: 0.1
+
+# Hardware
+device: "cuda"
+num_workers: 4
+
+# Checkpointing
+checkpoint_dir: "checkpoints"
+save_frequency: 5
+
+# Debugging
+debug: false

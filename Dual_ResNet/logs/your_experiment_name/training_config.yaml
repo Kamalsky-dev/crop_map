@@ -1,0 +1,10 @@
+augmentation: true
+log_dir: logs
+log_frequency: 100
+max_saved_samples: 10
+patch_size: 128
+save_predictions: true
+stride: 64
+train_json_path: E:\crop_map\Dual_ResNet\dataset.json
+val_frequency: 1
+val_json_path: null
